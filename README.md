@@ -1,5 +1,9 @@
 # SKETCH AI ARENA — Draw in the Air. Let AI Guess.
 
+[**Play the live demo**](https://sketch-ai-nine.vercel.app/) · [Automated build and tests](https://github.com/ilyesbc-dev/sketch-ai/actions/workflows/ci.yml)
+
+Play using your mouse or touch, or enable your webcam to try air drawing. The public demo runs the sketch classifier locally and keeps leaderboard scores in your browser.
+
 Built for **Skikda I-Tech Club** university technology exhibition.
 
 Stand 1–2 metres in front of a laptop webcam, raise your index finger to draw in the air with neon light, and watch a **100% local neural network** (pretrained **Quick, Draw! DoodleNet** CNN — 345 classes) guess your sketch in real time!
