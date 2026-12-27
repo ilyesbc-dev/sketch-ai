@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.pyc
+__pycache__/
+*.db
+.env
+.vscode/
+.DS_Store
+
+# Generated build products and local data
+build/
+*.tsbuildinfo
+*.exe
+.venv/
+.pytest_cache/
+.env.*
+!.env.example
